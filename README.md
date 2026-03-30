@@ -58,6 +58,21 @@ The script prints:
 - Classification report for each model
 - Final comparison table with all metrics
 
+## Output Snapshot
+
+Latest run summary:
+
+| Method | Acc | F1 | Time(s) | Size(MB) |
+|---|---:|---:|---:|---:|
+| Truncated (Baseline) | 0.8300 | 0.8468 | 153.26 | 417.65 |
+| Sliding Window (Mean Pool) | 0.8900 | 0.8764 | 191.11 | 417.65 |
+| Sliding Window (Max Pool) | 0.9000 | 0.8936 | 187.84 | 417.65 |
+| Hierarchical BERT | 0.7700 | 0.7890 | 290.78 | 459.72 |
+
+Output image:
+
+![Model output summary](Screenshot%202026-03-30%20230850.png)
+
 ## Notes
 - Default sample sizes are:
   - `NUM_TRAIN = 500`
